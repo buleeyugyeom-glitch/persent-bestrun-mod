@@ -1,0 +1,9 @@
+{
+    "geode": "6.2.0",
+    "gd": { "win": "2.2091" },
+    "id": "llgalbitanggdll.percent-best",
+    "name": "Percent / Best",
+    "version": "v1.0.0",
+    "developer": "llGalbitangGdll",
+    "description": "Shows current percent and best percent together."
+}
