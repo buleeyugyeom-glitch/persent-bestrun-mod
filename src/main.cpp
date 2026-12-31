@@ -5,8 +5,8 @@
 using namespace geode::prelude;
 
 class $modify(PercentBestLayer, PlayLayer) {
-    void updateProgressbar() {
-        PlayLayer::updateProgressbar();
+    void postUpdate(float dt) {
+        PlayLayer::postUpdate(dt);
 
         if (!m_percentageLabel || !m_level || m_level->isPlatformer()) return;
 
